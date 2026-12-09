@@ -1,0 +1,4 @@
+spring:
+  mongodb:
+    uri: mongodb://${DBTEST_USERNAME}:${DBTEST_PASSWORD}@localhost:${DB_PORT}
+    database: ${DBTEST_NAME}

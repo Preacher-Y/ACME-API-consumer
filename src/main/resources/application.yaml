@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ACME API consumer
+  mongodb:
+    uri: mongodb://${DB_USERNAME}:${DB_PASSWORD}@localhost:${DB_PORT}
+    database: ${DB_NAME}
+
+server:
+  port: 9000
